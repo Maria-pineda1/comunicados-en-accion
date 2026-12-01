@@ -6,9 +6,10 @@ window.INDICE = [
   { t: "Anuncios del departamento Comercial", p: 9 },
   { t: "Datos del saber", p: 14 },
   { t: "Anuncios importantes", p: 18 },
-  { t: "Calendario Noviembre", p: 34 },
+  { t: "Calendario Diciembre", p: 34 },
   { t: "Promociones para tus clientes", p: 36 },
-  { t: "Promociones para ti", p: 42 },
-  { t: "Competencias", p: 45 },
-  { t: "Síguenos en nuestras redes", p: 51 }
+  { t: "La Parranda del Ahorro", p: 37 },
+  { t: "Promociones para ti", p: 50 },
+  { t: "Competencias", p: 53 },
+  { t: "Síguenos en nuestras redes", p: 59 }
 ];
