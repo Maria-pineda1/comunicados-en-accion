@@ -7,7 +7,6 @@ window.INDICE = [
   { t: "Anuncios importantes", p: 18 },
   { t: "Calendario Diciembre", p: 34 },
   { t: "Promociones para tus clientes", p: 36 },
-  { t: "La Parranda del Ahorro", p: 37 },
   { t: "Promociones para ti", p: 51 },
   { t: "Competencias", p: 54 },
   { t: "Premiaciones Noviembre", p: 59 },
