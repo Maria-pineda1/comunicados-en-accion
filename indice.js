@@ -8,8 +8,9 @@ window.INDICE = [
   { t: "Calendario Diciembre", p: 34 },
   { t: "Promociones para tus clientes", p: 36 },
   { t: "La Parranda del Ahorro", p: 37 },
-  { t: "Promociones para ti", p: 50 },
-  { t: "Competencias", p: 53 },
-  { t: "Conoce a nuestros embajadores", p: 59 },
-  { t: "Síguenos en nuestras redes", p: 60 }
+  { t: "Promociones para ti", p: 51 },
+  { t: "Competencias", p: 54 },
+  { t: "Premiaciones Noviembre", p: 59 },
+  { t: "Conoce a nuestros embajadores", p: 63 },
+  { t: "Síguenos en nuestras redes", p: 64 }
 ];
